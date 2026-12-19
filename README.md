@@ -44,7 +44,7 @@
 ## APK 파일 위치
 
 - 저장소: [`apk/AROK_추억을저장하는타임캡슐_release.apk`](apk/AROK_추억을저장하는타임캡슐_release.apk) (release 빌드, 18MB)
-- GitHub Release: [v0.1.0](https://github.com/kjj021207-alt/arok-timecapsule/releases/tag/v0.1.0)
+- GitHub Release: [v0.1.0](https://github.com/pangjae1207/arok-timecapsule/releases/tag/v0.1.0)
 
 ## 실행 방법
 
